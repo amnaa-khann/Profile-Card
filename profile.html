@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Profile Card </title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+
+    <style>
+    body {
+        align-items: center;
+        justify-content: center;
+        display: flex;
+        background-color: powderblue;
+    }
+
+    .profile-card {
+        width: 50vh;
+        height: 80vh;
+        background-color: beige;
+    }
+
+    .image img {
+        max-width: 100px;
+        max-height: 100px;
+        background-color:aliceblue;
+        margin-top: 20%;
+        border-radius: 50%;
+        object-fit: cover;
+        border: 2px solid powderblue;
+    }
+
+    .image {
+        justify-content: center;
+        display: flex;
+    }
+
+    .socials {
+        margin: 40px auto 0;
+        width: 200px;
+        height: 50px;
+        display: flex;
+        align-items: center;
+        justify-content: space-around;
+        background-color: powderblue;
+    }
+    .socials a {
+            margin: 0 10px;
+            font-size: 25px;
+            color: #333;
+    }
+
+button {
+  display: block;
+  margin: 120px auto 0;     
+  width: 120px;            
+  height: 40px;
+  color: beige;
+  background-color: powderblue;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: all 0.2s ease-in;
+  border: 2px solid powderblue;
+  font-size: 16px;
+  text-align: center;
+}
+
+
+    button:hover {
+        background-color: rgb(102, 143, 148);
+    }
+    
+    button:active {
+        transform: scale(0.9);
+    }
+</style>
+</head>
+<body>
+    <div class="profile-card">
+
+        <div class="image"> <img src="https://i.pinimg.com/736x/06/e9/de/06e9dee956386778172d55f278f1f0a9.jpg"> </img>
+        </div>
+        <div class="socials"> 
+            <a href="#"><i class="fa-brands fa-facebook"></i></a>
+         <a href="#"><i class="fa-brands fa-instagram"></i></a>
+         <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+        </div>
+        <button> Enter </button>
+    </div>
+</body>
+</html>
